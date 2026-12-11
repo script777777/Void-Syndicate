@@ -1,2 +1,0 @@
-# Void-Syndicate
-Admin Script
